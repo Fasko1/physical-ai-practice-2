@@ -1,0 +1,79 @@
+{
+  "episodes": [
+    {
+      "episode": 1,
+      "reward": 1505.262874186039,
+      "grasped": true,
+      "success": true,
+      "final_distance_m": 0.003975701609472289
+    },
+    {
+      "episode": 2,
+      "reward": 1564.025491118431,
+      "grasped": true,
+      "success": true,
+      "final_distance_m": 0.005600030915417436
+    },
+    {
+      "episode": 3,
+      "reward": 1513.6623113155365,
+      "grasped": true,
+      "success": true,
+      "final_distance_m": 0.0029077811929516867
+    },
+    {
+      "episode": 4,
+      "reward": 1347.3670591115952,
+      "grasped": true,
+      "success": true,
+      "final_distance_m": 0.022138155914542594
+    },
+    {
+      "episode": 5,
+      "reward": 1572.444324016571,
+      "grasped": true,
+      "success": true,
+      "final_distance_m": 0.009871813175013832
+    },
+    {
+      "episode": 6,
+      "reward": 1611.7682416439056,
+      "grasped": true,
+      "success": true,
+      "final_distance_m": 0.007732091273335677
+    },
+    {
+      "episode": 7,
+      "reward": 1506.818575501442,
+      "grasped": true,
+      "success": true,
+      "final_distance_m": 0.008495631159565331
+    },
+    {
+      "episode": 8,
+      "reward": 1401.7758026719093,
+      "grasped": true,
+      "success": true,
+      "final_distance_m": 0.010409643171544046
+    },
+    {
+      "episode": 9,
+      "reward": 1569.371151804924,
+      "grasped": true,
+      "success": true,
+      "final_distance_m": 0.005514356179229048
+    },
+    {
+      "episode": 10,
+      "reward": 1566.7102834582329,
+      "grasped": true,
+      "success": true,
+      "final_distance_m": 0.007983475596372082
+    }
+  ],
+  "source": "Saved Colab notebook output, execution 16",
+  "n": 10,
+  "successes": 10,
+  "threshold_m": 0.05,
+  "evaluation_seed": 42
+}

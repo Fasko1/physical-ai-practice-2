@@ -1,0 +1,6 @@
+{
+  "manual_evaluation_checkpoint_matches_source_drive": true,
+  "source_drive_path": "logs/box_target_4/model_1000.pt",
+  "sha256": "77726dc4a8c34c9cf6a322e809ab48dd474553c357405880fe821a9ca04245c5",
+  "source_archive": "panda_source_results.zip"
+}

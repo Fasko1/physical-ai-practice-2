@@ -1,0 +1,87 @@
+Saving continue_experiments.py to continue_experiments.py
+[
+  {
+    "experiment": "baseline",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{}",
+    "mean_reward": 1347.14,
+    "SR": "10/10",
+    "training_seconds_recorded": 4129.489645242691,
+    "behavior": ""
+  }
+]
+Download backup: /content/panda_results_baseline_100623.zip
+
+===== scale_half =====
+Starting: /usr/bin/python3 -u colab_train.py
+Learning iteration 0/500
+Learning iteration 50/500
+Learning iteration 100/500
+Learning iteration 150/500
+Learning iteration 200/500
+Learning iteration 250/500
+Learning iteration 300/500
+Learning iteration 350/500
+Learning iteration 400/500
+Learning iteration 450/500
+Обучение завершено за 2283 с (38.0 мин)
+[
+  {
+    "experiment": "baseline",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{}",
+    "mean_reward": 1347.14,
+    "SR": "10/10",
+    "training_seconds_recorded": 4129.489645242691,
+    "behavior": ""
+  },
+  {
+    "experiment": "scale_half",
+    "num_envs": 4096,
+    "max_iters": 500,
+    "reward_overrides": "{}",
+    "mean_reward": 684.87,
+    "SR": "",
+    "training_seconds_recorded": 2282.5070004463196,
+    "behavior": ""
+  }
+]
+Download backup: /content/panda_results_scale_half_trained_104454.zip
+Starting: /usr/bin/python3 -u colab_evaluate.py /content/panda_practice_2/logs/scale_half/model_499.pt
+{"episode": 1, "reward": 830.4262182712555, "grasped": false, "success": false, "final_distance_m": 0.2282617495372593}
+{"episode": 2, "reward": 684.7415060400963, "grasped": false, "success": false, "final_distance_m": 0.3869085427042096}
+{"episode": 3, "reward": 656.7806560993195, "grasped": false, "success": false, "final_distance_m": 0.42474300449529157}
+{"episode": 4, "reward": 700.0531069636345, "grasped": false, "success": false, "final_distance_m": 0.37331723900119584}
+{"episode": 5, "reward": 682.5855430960655, "grasped": false, "success": false, "final_distance_m": 0.3968711746924861}
+{"episode": 6, "reward": 764.924734711647, "grasped": false, "success": false, "final_distance_m": 0.2983377899964659}
+{"episode": 7, "reward": 685.3767350316048, "grasped": false, "success": false, "final_distance_m": 0.363255850697515}
+{"episode": 8, "reward": 668.727162361145, "grasped": false, "success": false, "final_distance_m": 0.43564459221837415}
+{"episode": 9, "reward": 688.192614197731, "grasped": false, "success": false, "final_distance_m": 0.38867219389354346}
+{"episode": 10, "reward": 687.7678135633469, "grasped": false, "success": false, "final_distance_m": 0.3833389614753506}
+SR = 0/10
+[
+  {
+    "experiment": "baseline",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{}",
+    "mean_reward": 1347.14,
+    "SR": "10/10",
+    "training_seconds_recorded": 4129.489645242691,
+    "behavior": ""
+  },
+  {
+    "experiment": "scale_half",
+    "num_envs": 4096,
+    "max_iters": 500,
+    "reward_overrides": "{}",
+    "mean_reward": 684.87,
+    "SR": "0/10",
+    "training_seconds_recorded": 2282.5070004463196,
+    "behavior": ""
+  }
+]
+Download backup: /content/panda_results_scale_half_evaluated_104739.zip
+

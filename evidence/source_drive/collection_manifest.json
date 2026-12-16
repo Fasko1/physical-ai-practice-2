@@ -1,0 +1,58 @@
+{
+  "baseline": [
+    "logs/baseline/config.json",
+    "logs/baseline/environment.json",
+    "logs/baseline/evaluation.json",
+    "logs/baseline/events.out.tfevents.1797322158.35a7b360bf1d.7340.0",
+    "logs/baseline/events.out.tfevents.1797323223.35a7b360bf1d.12136.0",
+    "logs/baseline/events.out.tfevents.1797327452.35a7b360bf1d.30524.0",
+    "logs/baseline/inference.txt",
+    "logs/baseline/model_1000.pt",
+    "logs/baseline/settings.json",
+    "logs/baseline/timing.json",
+    "logs/baseline/training.txt",
+    "logs/baseline/training_resume_100.txt"
+  ],
+  "scale_half": [
+    "logs/scale_half/evaluation.json",
+    "logs/scale_half/recovered_summary.json",
+    "logs/scale_half/settings.json"
+  ],
+  "box_target_strong": [
+    "logs/box_target_strong/settings.json",
+    "logs/box_target_strong/environment.json",
+    "logs/box_target_strong/config.json",
+    "logs/box_target_strong/model_1000.pt",
+    "logs/box_target_strong/timing.json",
+    "logs/box_target_strong/training.txt",
+    "logs/box_target_strong/events.out.tfevents.1797345878.a74cab27cabc.5599.0",
+    "logs/box_target_strong/inference.txt",
+    "logs/box_target_strong/events.out.tfevents.1797350398.a74cab27cabc.25509.0",
+    "logs/box_target_strong/video.mp4",
+    "logs/box_target_strong/evaluation.json"
+  ],
+  "qpos_strong": [
+    "logs/qpos_strong/settings.json",
+    "logs/qpos_strong/training.txt",
+    "logs/qpos_strong/environment.json",
+    "logs/qpos_strong/config.json",
+    "logs/qpos_strong/model_1000.pt",
+    "logs/qpos_strong/timing.json",
+    "logs/qpos_strong/events.out.tfevents.1797350590.a74cab27cabc.26455.0",
+    "logs/qpos_strong/inference.txt",
+    "logs/qpos_strong/events.out.tfevents.1797354594.a74cab27cabc.43991.0",
+    "logs/qpos_strong/video.mp4",
+    "logs/qpos_strong/evaluation.json"
+  ],
+  "box_target_4": [
+    "logs/box_target_4/settings.json",
+    "logs/box_target_4/training.txt",
+    "logs/box_target_4/environment.json",
+    "logs/box_target_4/config.json",
+    "logs/box_target_4/model_1000.pt",
+    "logs/box_target_4/timing.json",
+    "logs/box_target_4/events.out.tfevents.1797354765.a74cab27cabc.44846.0",
+    "logs/box_target_4/inference.txt",
+    "logs/box_target_4/events.out.tfevents.1797359239.a74cab27cabc.64419.0"
+  ]
+}

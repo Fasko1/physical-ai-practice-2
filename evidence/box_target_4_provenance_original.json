@@ -1,0 +1,13 @@
+{
+  "experiment": "box_target_4",
+  "expected_training_reward": 999.09,
+  "training_reward_override": {
+    "box_target": 4.0
+  },
+  "evaluation_reward": "default environment",
+  "evaluation_seed": 42,
+  "episodes": 10,
+  "success_threshold_m": 0.05,
+  "checkpoint_source": "manual upload: model_1000.pt",
+  "source_experiment_requires_user_confirmation": true
+}

@@ -1,0 +1,9 @@
+{
+  "exp_name": "box_target_4",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "reward_overrides": {
+    "box_target": 4.0
+  },
+  "seed": 1
+}

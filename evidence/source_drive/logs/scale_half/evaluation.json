@@ -1,0 +1,79 @@
+{
+    "episodes":  [
+                     {
+                         "episode":  1,
+                         "reward":  830.4262182712555,
+                         "grasped":  false,
+                         "success":  false,
+                         "final_distance_m":  0.2282617495372593
+                     },
+                     {
+                         "episode":  2,
+                         "reward":  684.7415060400963,
+                         "grasped":  false,
+                         "success":  false,
+                         "final_distance_m":  0.3869085427042096
+                     },
+                     {
+                         "episode":  3,
+                         "reward":  656.7806560993195,
+                         "grasped":  false,
+                         "success":  false,
+                         "final_distance_m":  0.42474300449529157
+                     },
+                     {
+                         "episode":  4,
+                         "reward":  700.0531069636345,
+                         "grasped":  false,
+                         "success":  false,
+                         "final_distance_m":  0.37331723900119584
+                     },
+                     {
+                         "episode":  5,
+                         "reward":  682.5855430960655,
+                         "grasped":  false,
+                         "success":  false,
+                         "final_distance_m":  0.3968711746924861
+                     },
+                     {
+                         "episode":  6,
+                         "reward":  764.924734711647,
+                         "grasped":  false,
+                         "success":  false,
+                         "final_distance_m":  0.2983377899964659
+                     },
+                     {
+                         "episode":  7,
+                         "reward":  685.3767350316048,
+                         "grasped":  false,
+                         "success":  false,
+                         "final_distance_m":  0.363255850697515
+                     },
+                     {
+                         "episode":  8,
+                         "reward":  668.727162361145,
+                         "grasped":  false,
+                         "success":  false,
+                         "final_distance_m":  0.43564459221837415
+                     },
+                     {
+                         "episode":  9,
+                         "reward":  688.192614197731,
+                         "grasped":  false,
+                         "success":  false,
+                         "final_distance_m":  0.38867219389354346
+                     },
+                     {
+                         "episode":  10,
+                         "reward":  687.7678135633469,
+                         "grasped":  false,
+                         "success":  false,
+                         "final_distance_m":  0.3833389614753506
+                     }
+                 ],
+    "source":  "Recovered from saved notebook output; checkpoint not available locally",
+    "n":  10,
+    "successes":  0,
+    "threshold_m":  0.05,
+    "evaluation_seed":  42
+}

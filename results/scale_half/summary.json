@@ -1,0 +1,15 @@
+{
+  "experiment": "scale_half",
+  "num_envs": 4096,
+  "max_iters": 500,
+  "reward_overrides": "{}",
+  "mean_reward": 684.87,
+  "successes": 0,
+  "episodes": 10,
+  "SR": "0/10",
+  "delta_mean_reward": -662.27,
+  "delta_successes": -10,
+  "training_seconds_recorded": 2282.5070004463196,
+  "baseline_time_is_partial": false,
+  "behavior": "0/10 поднятий выше порога, 0/10 доставок; дистанции в конце 0.228–0.436 м."
+}

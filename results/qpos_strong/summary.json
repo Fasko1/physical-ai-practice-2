@@ -1,0 +1,15 @@
+{
+  "experiment": "qpos_strong",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "reward_overrides": "{\"robot_target_qpos\": 30.0}",
+  "mean_reward": 4337.97,
+  "successes": 0,
+  "episodes": 10,
+  "SR": "0/10",
+  "delta_mean_reward": 2990.83,
+  "delta_successes": -10,
+  "training_seconds_recorded": 3962.4895746707916,
+  "baseline_time_is_partial": false,
+  "behavior": "0/10 поднятий и доставок. В первом видео рука остаётся около стартовой позы с небольшими движениями и не захватывает куб."
+}

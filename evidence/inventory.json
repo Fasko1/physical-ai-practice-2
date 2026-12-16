@@ -1,0 +1,38 @@
+{
+  "baseline": {
+    "checkpoint": true,
+    "full_training_logs": true,
+    "evaluation": true,
+    "video": true,
+    "video_source": "Embedded notebook output, visually reviewed",
+    "source": "panda_source_results.zip: full training log and saved conditions"
+  },
+  "scale_half": {
+    "checkpoint": false,
+    "full_training_logs": false,
+    "evaluation": true,
+    "source": "saved notebook output"
+  },
+  "box_target_strong": {
+    "checkpoint": true,
+    "full_training_logs": true,
+    "evaluation": true,
+    "source": "panda_source_results.zip: full training log and saved conditions",
+    "video": true
+  },
+  "qpos_strong": {
+    "checkpoint": true,
+    "full_training_logs": true,
+    "evaluation": true,
+    "source": "panda_source_results.zip: full training log and saved conditions",
+    "video": true
+  },
+  "box_target_4": {
+    "checkpoint": true,
+    "full_training_logs": true,
+    "evaluation": true,
+    "source": "panda_source_results.zip: full training log and saved conditions"
+  },
+  "missing_artifacts_may_still_be_on_original_google_drive": true,
+  "all_five_evaluations_complete": true
+}

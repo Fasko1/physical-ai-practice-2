@@ -1,0 +1,18 @@
+{
+  "checkpoints/baseline/model_1000.pt": {
+    "sha256": "82215ed78747c1d92077b71df4cee40a0134ac853b36983ba7dc7367177ef05a",
+    "bytes": 4803701
+  },
+  "checkpoints/box_target_4/model_1000.pt": {
+    "sha256": "77726dc4a8c34c9cf6a322e809ab48dd474553c357405880fe821a9ca04245c5",
+    "bytes": 4803701
+  },
+  "checkpoints/box_target_strong/model_1000.pt": {
+    "sha256": "39f8159d581214f95001cb4d06ecfb49f2aeb14f5317729382631a8b51d44ba3",
+    "bytes": 4803701
+  },
+  "checkpoints/qpos_strong/model_1000.pt": {
+    "sha256": "9527d604b9c42f5144e63ca9e8cc2057f0792be85988b6c317bafe9eef7cd16c",
+    "bytes": 4803701
+  }
+}

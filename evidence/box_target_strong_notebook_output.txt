@@ -1,0 +1,110 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+[
+  {
+    "experiment": "baseline",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{}",
+    "mean_reward": 1347.14,
+    "SR": "10/10",
+    "training_seconds_recorded": 4129.489645242691,
+    "behavior": ""
+  },
+  {
+    "experiment": "box_target_strong",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{\"box_target\": 40.0}",
+    "mean_reward": "",
+    "SR": "",
+    "training_seconds_recorded": "",
+    "behavior": ""
+  }
+]
+Download backup: /content/panda_results_baseline_144245.zip
+
+===== box_target_strong =====
+Starting: /usr/bin/python3 -u colab_train.py
+Learning iteration 0/1001
+Learning iteration 50/1001
+Learning iteration 100/1001
+Learning iteration 150/1001
+Learning iteration 200/1001
+Learning iteration 250/1001
+Learning iteration 300/1001
+Learning iteration 350/1001
+Learning iteration 400/1001
+Learning iteration 450/1001
+Learning iteration 500/1001
+Learning iteration 550/1001
+Learning iteration 600/1001
+Learning iteration 650/1001
+Learning iteration 700/1001
+Learning iteration 750/1001
+Learning iteration 800/1001
+Learning iteration 850/1001
+Learning iteration 900/1001
+Learning iteration 950/1001
+Learning iteration 1000/1001
+Обучение завершено за 4480 с (74.7 мин)
+[
+  {
+    "experiment": "baseline",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{}",
+    "mean_reward": 1347.14,
+    "SR": "10/10",
+    "training_seconds_recorded": 4129.489645242691,
+    "behavior": ""
+  },
+  {
+    "experiment": "box_target_strong",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{\"box_target\": 40.0}",
+    "mean_reward": 4777.92,
+    "SR": "",
+    "training_seconds_recorded": 4479.757796764374,
+    "behavior": ""
+  }
+]
+Download backup: /content/panda_results_box_target_strong_trained_155924.zip
+Starting: /usr/bin/python3 -u colab_evaluate.py /content/drive/MyDrive/panda_practice_2/logs/box_target_strong/model_1000.pt
+{"episode": 1, "reward": 1504.0611899495125, "grasped": true, "success": true, "final_distance_m": 0.006165294055834785}
+{"episode": 2, "reward": 1545.333950817585, "grasped": true, "success": true, "final_distance_m": 0.01409321651416497}
+{"episode": 3, "reward": 1501.5317132472992, "grasped": true, "success": true, "final_distance_m": 0.0028741214995702713}
+{"episode": 4, "reward": 1331.6790198683739, "grasped": true, "success": true, "final_distance_m": 0.023035439751636858}
+{"episode": 5, "reward": 1593.2199447751045, "grasped": true, "success": true, "final_distance_m": 0.012107701328723975}
+{"episode": 6, "reward": 1610.7479375004768, "grasped": true, "success": true, "final_distance_m": 0.01183044975129399}
+{"episode": 7, "reward": 1477.0393037199974, "grasped": true, "success": true, "final_distance_m": 0.008184671768657479}
+{"episode": 8, "reward": 1445.4687149524689, "grasped": true, "success": true, "final_distance_m": 0.012644110889087774}
+{"episode": 9, "reward": 1571.5160180330276, "grasped": true, "success": true, "final_distance_m": 0.009636383565183326}
+{"episode": 10, "reward": 1575.8999341130257, "grasped": true, "success": true, "final_distance_m": 0.009218983176793066}
+SR = 10/10
+[
+  {
+    "experiment": "baseline",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{}",
+    "mean_reward": 1347.14,
+    "SR": "10/10",
+    "training_seconds_recorded": 4129.489645242691,
+    "behavior": ""
+  },
+  {
+    "experiment": "box_target_strong",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{\"box_target\": 40.0}",
+    "mean_reward": 4777.92,
+    "SR": "10/10",
+    "training_seconds_recorded": 4479.757796764374,
+    "behavior": ""
+  }
+]
+Download backup: /content/panda_results_box_target_strong_evaluated_160221.zip
+
+Requested experiments completed. Save the last ZIP and send it for the report.
+Timing for interrupted/resumed runs records only the last completed segment; report separately.

@@ -1,0 +1,7 @@
+{
+  "exp_name": "scale_half",
+  "num_envs": 4096,
+  "max_iters": 500,
+  "reward_overrides": {},
+  "seed": 1
+}

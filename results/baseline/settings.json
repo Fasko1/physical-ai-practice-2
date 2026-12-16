@@ -1,0 +1,7 @@
+{
+  "exp_name": "baseline",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "reward_overrides": {},
+  "seed": 1
+}

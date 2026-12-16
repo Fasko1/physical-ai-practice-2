@@ -1,0 +1,9 @@
+{
+  "evaluations": "5 complete evaluations; 50 episodes; success thresholds and totals verified",
+  "checkpoint_hashes": "All available checkpoints match the SHA-256 manifest",
+  "python": "All Python files parsed successfully; wrapper imported and --help checked",
+  "plots": "Generated from included measured data using matplotlib; visually inspected",
+  "gpu_execution_of_packaged_cli": "Not rerun locally: this machine has no NVIDIA GPU",
+  "source_experiments": "Actual Colab runs and saved outputs, not regenerated training results",
+  "limitations": "See REPORT.md and evidence/inventory.json for missing full logs, models and videos"
+}

@@ -1,0 +1,9 @@
+{
+  "exp_name": "qpos_strong",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "reward_overrides": {
+    "robot_target_qpos": 30.0
+  },
+  "seed": 1
+}

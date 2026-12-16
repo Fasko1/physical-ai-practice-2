@@ -1,0 +1,10 @@
+# Core versions used for the experiments. Full evaluation environment: evidence/requirements-evaluation.txt.
+playground[learning]==0.1.0
+jax[cuda12]==0.6.2
+mujoco==3.5.0
+mujoco-mjx==3.5.0
+rsl-rl-lib==3.3.0
+tensorboard
+imageio
+imageio-ffmpeg
+matplotlib

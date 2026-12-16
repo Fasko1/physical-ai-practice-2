@@ -1,0 +1,58 @@
+
+Starting: /usr/bin/python3 -u colab_train.py
+Learning iteration 0/1001
+Learning iteration 50/1001
+Learning iteration 100/1001
+Learning iteration 150/1001
+Learning iteration 200/1001
+Learning iteration 250/1001
+Learning iteration 300/1001
+Learning iteration 350/1001
+Learning iteration 400/1001
+Learning iteration 450/1001
+Learning iteration 500/1001
+Learning iteration 550/1001
+Learning iteration 600/1001
+Learning iteration 650/1001
+Learning iteration 700/1001
+Learning iteration 750/1001
+Learning iteration 800/1001
+Learning iteration 850/1001
+Learning iteration 900/1001
+Learning iteration 950/1001
+Learning iteration 1000/1001
+Обучение завершено за 4425 с (73.7 мин)
+[
+  {
+    "experiment": "baseline",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{}",
+    "mean_reward": 1347.14,
+    "SR": "10/10",
+    "training_seconds_recorded": 4129.489645242691,
+    "behavior": ""
+  },
+  {
+    "experiment": "qpos_strong",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{\"robot_target_qpos\": 30.0}",
+    "mean_reward": 4337.97,
+    "SR": "0/10",
+    "training_seconds_recorded": 3962.4895746707916,
+    "behavior": ""
+  },
+  {
+    "experiment": "box_target_4",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{\"box_target\": 4.0}",
+    "mean_reward": 999.09,
+    "SR": "",
+    "training_seconds_recorded": 4424.671605825424,
+    "behavior": ""
+  }
+]
+Download backup: /content/panda_results_box_target_4_trained_182634.zip
+Starting: /usr/bin/python3 -u colab_evaluate.py /content/drive/MyDrive/panda_practice_2/logs/box_target_4/model_1000.pt

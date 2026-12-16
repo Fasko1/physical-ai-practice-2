@@ -1,0 +1,97 @@
+[
+  {
+    "experiment": "baseline",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{}",
+    "mean_reward": 1347.14,
+    "SR": "10/10",
+    "training_seconds_recorded": 4129.489645242691,
+    "behavior": ""
+  }
+]
+Download backup: /content/panda_results_baseline_160236.zip
+
+===== qpos_strong =====
+Starting: /usr/bin/python3 -u colab_train.py
+Learning iteration 0/1001
+Learning iteration 50/1001
+Learning iteration 100/1001
+Learning iteration 150/1001
+Learning iteration 200/1001
+Learning iteration 250/1001
+Learning iteration 300/1001
+Learning iteration 350/1001
+Learning iteration 400/1001
+Learning iteration 450/1001
+Learning iteration 500/1001
+Learning iteration 550/1001
+Learning iteration 600/1001
+Learning iteration 650/1001
+Learning iteration 700/1001
+Learning iteration 750/1001
+Learning iteration 800/1001
+Learning iteration 850/1001
+Learning iteration 900/1001
+Learning iteration 950/1001
+Learning iteration 1000/1001
+Обучение завершено за 3962 с (66.0 мин)
+[
+  {
+    "experiment": "baseline",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{}",
+    "mean_reward": 1347.14,
+    "SR": "10/10",
+    "training_seconds_recorded": 4129.489645242691,
+    "behavior": ""
+  },
+  {
+    "experiment": "qpos_strong",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{\"robot_target_qpos\": 30.0}",
+    "mean_reward": 4337.97,
+    "SR": "",
+    "training_seconds_recorded": 3962.4895746707916,
+    "behavior": ""
+  }
+]
+Download backup: /content/panda_results_qpos_strong_trained_170916.zip
+Starting: /usr/bin/python3 -u colab_evaluate.py /content/drive/MyDrive/panda_practice_2/logs/qpos_strong/model_1000.pt
+{"episode": 1, "reward": 103.98832470178604, "grasped": false, "success": false, "final_distance_m": 0.22826174401888763}
+{"episode": 2, "reward": 105.20345336198807, "grasped": false, "success": false, "final_distance_m": 0.3869085427042096}
+{"episode": 3, "reward": 107.62210565805435, "grasped": false, "success": false, "final_distance_m": 0.4247429979709604}
+{"episode": 4, "reward": 106.41673958301544, "grasped": false, "success": false, "final_distance_m": 0.3733172379203862}
+{"episode": 5, "reward": 98.76041346788406, "grasped": false, "success": false, "final_distance_m": 0.39687117726112137}
+{"episode": 6, "reward": 104.79212087392807, "grasped": false, "success": false, "final_distance_m": 0.2983377931736004}
+{"episode": 7, "reward": 105.38812440633774, "grasped": false, "success": false, "final_distance_m": 0.363255850697515}
+{"episode": 8, "reward": 105.98803514242172, "grasped": false, "success": false, "final_distance_m": 0.43564459221837415}
+{"episode": 9, "reward": 113.37395644187927, "grasped": false, "success": false, "final_distance_m": 0.38867219027005906}
+{"episode": 10, "reward": 97.11049747467041, "grasped": false, "success": false, "final_distance_m": 0.38355630078603314}
+SR = 0/10
+[
+  {
+    "experiment": "baseline",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{}",
+    "mean_reward": 1347.14,
+    "SR": "10/10",
+    "training_seconds_recorded": 4129.489645242691,
+    "behavior": ""
+  },
+  {
+    "experiment": "qpos_strong",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "reward_overrides": "{\"robot_target_qpos\": 30.0}",
+    "mean_reward": 4337.97,
+    "SR": "0/10",
+    "training_seconds_recorded": 3962.4895746707916,
+    "behavior": ""
+  }
+]
+Download backup: /content/panda_results_qpos_strong_evaluated_171208.zip
+

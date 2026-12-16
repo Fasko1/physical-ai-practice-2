@@ -1,0 +1,15 @@
+{
+  "experiment": "box_target_4",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "reward_overrides": "{\"box_target\": 4.0}",
+  "mean_reward": 999.09,
+  "successes": 10,
+  "episodes": 10,
+  "SR": "10/10",
+  "delta_mean_reward": -348.05,
+  "delta_successes": 0,
+  "training_seconds_recorded": 4424.671605825424,
+  "baseline_time_is_partial": false,
+  "behavior": "10/10 поднятий выше порога и доставок; дистанции в конце 0.0034–0.0180 м."
+}

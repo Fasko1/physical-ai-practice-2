@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+/logs/
+.ipynb_checkpoints/
+notebooks/COLLECT_DRIVE_RESULTS.ipynb
+YANDEX_DOCUMENT.txt

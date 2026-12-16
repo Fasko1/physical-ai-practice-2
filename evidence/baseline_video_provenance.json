@@ -1,0 +1,8 @@
+{
+  "source": "practice_2_colab_fixed (2).ipynb",
+  "cell": 12,
+  "experiment": "baseline",
+  "checkpoint": "model_1000.pt",
+  "description": "Embedded video from successful baseline SR evaluation; evaluator renders episode 1 only",
+  "bytes": 67132
+}
