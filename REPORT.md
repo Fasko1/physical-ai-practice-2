@@ -33,11 +33,11 @@
 
 | Эксперимент | Изменения в коде / настройки Colab | Команда запуска (Colab) |
 |---|---|---|
-| baseline | `EXP_NAME = "baseline"; MAX_ITERS = 1001` | |
-| scale_half | `EXP_NAME = "scale_half"; MAX_ITERS = 500` | |
-| box_target_strong | `EXP_NAME = "box_target_strong"; MAX_ITERS = 1001; env_cfg.reward_config.scales.box_target = 40.0` | |
-| qpos_strong | `EXP_NAME = "qpos_strong"; MAX_ITERS = 1001; env_cfg.reward_config.scales.robot_target_qpos = 30.0` | |
-| box_target_4 | `EXP_NAME = "box_target_4"; MAX_ITERS = 1001; env_cfg.reward_config.scales.box_target = 4.0` | |
+| baseline | `EXP_NAME = "baseline"`<br>`MAX_ITERS = 1001` | |
+| scale_half | `EXP_NAME = "scale_half"`<br>`MAX_ITERS = 500` | |
+| box_target_strong | `EXP_NAME = "box_target_strong"`<br>`MAX_ITERS = 1001`<br>`env_cfg.reward_config.scales.box_target = 40.0` | |
+| qpos_strong | `EXP_NAME = "qpos_strong"`<br>`MAX_ITERS = 1001`<br>`env_cfg.reward_config.scales.robot_target_qpos = 30.0` | |
+| box_target_4 | `EXP_NAME = "box_target_4"`<br>`MAX_ITERS = 1001`<br>`env_cfg.reward_config.scales.box_target = 4.0` | |
 
 Полная таблица с настройками, метриками, временем, изменениями относительно baseline и наблюдениями — [results/observations.csv](results/observations.csv).
 
